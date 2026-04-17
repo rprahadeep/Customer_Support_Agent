@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Refund Policy",
+    "content": "Customers can request a full refund within 7 days of delivery if the product is damaged, defective, or significantly different from the description. Refund requests after 7 days are not eligible unless approved by senior support."
+  },
+  {
+    "title": "Return Policy",
+    "content": "Items can be returned within 10 days of delivery if they are unused, in original packaging, and include all accessories. Return shipping is free only when the item arrived damaged or the wrong item was delivered."
+  },
+  {
+    "title": "Delivery Delay Policy",
+    "content": "If an order is delayed by more than 5 days beyond the estimated delivery date, the customer may request a shipping fee refund or cancel the order before delivery."
+  },
+  {
+    "title": "Damaged Product Policy",
+    "content": "Customers should report damaged products within 48 hours of delivery and provide clear photos of the damage. Eligible cases can receive a replacement or refund after verification."
+  },
+  {
+    "title": "Cancellation Policy",
+    "content": "Orders can be cancelled without penalty before dispatch. Once an order has been dispatched, cancellation is no longer possible and the customer must follow the return policy after delivery."
+  },
+  {
+    "title": "Exchange Policy",
+    "content": "Size or color exchanges are available within 7 days of delivery for eligible products marked exchangeable. Exchanges are subject to stock availability."
+  }
+]
